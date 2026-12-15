@@ -1,6 +1,6 @@
 # Qdrant Vector Store
 
-Flow Steward extension `flowsteward.qdrant`, version **1.0.7**.
+Flow Steward extension `flowsteward.qdrant`, version **1.0.8**.
 
 Build document retrieval and cited-answer workflows around a Qdrant collection. Prepare text into overlapping chunks with stable IDs and provenance, replace a document’s stored chunks, delete a document, or work directly with vector points through upsert, get and delete operations. Dense vector search accepts filters and score thresholds and returns matches, source identifiers, exact excerpts and assembled context for downstream steps.
 
@@ -49,19 +49,19 @@ pinned shared GitHub Actions workflow using `.github/release-config.json` to tes
 package both Linux runtime targets, and publish the release assets automatically.
 Manual ZIP uploads are not part of the release process.
 
-After merging the version **1.0.7** update into `main`, create and push its tag:
+After merging the version **1.0.8** update into `main`, create and push its tag:
 
 ```sh
 git switch main
 git pull --ff-only
-git tag -a v1.0.4 -m "Release v1.0.4"
-git push origin v1.0.4
+git tag -a v1.0.8 -m "Release v1.0.8"
+git push origin v1.0.8
 ```
 
 To rerun the workflow for an existing tag without moving it:
 
 ```sh
-gh workflow run release.yml --ref main -f tag=v1.0.4
+gh workflow run release.yml --ref main -f tag=v1.0.8
 ```
 
 The manifest remains the source for release identity and catalog descriptions.
